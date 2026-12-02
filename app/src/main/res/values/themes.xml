@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.XPTKiller" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#00E5FF</item>
+        <item name="android:windowBackground">#0B0E14</item>
+        <item name="colorOnPrimary">#0B0E14</item>
+    </style>
+</resources>
