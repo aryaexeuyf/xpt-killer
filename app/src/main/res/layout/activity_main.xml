@@ -1,0 +1,59 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B0E14">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="XPT KILLER v1.0"
+            android:textColor="#00E5FF"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_gravity="center"/>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            app:cardBackgroundColor="#161B22"
+            app:cardCornerRadius="15dp"
+            app:strokeColor="#00E5FF"
+            app:strokeWidth="1dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="15dp">
+                <TextView android:id="@+id/txtStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Scanning Network..." android:textColor="#FFFFFF" android:textSize="16sp"/>
+                <TextView android:id="@+id/txtWifiInfo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SSID: Loading..." android:textColor="#00E5FF" />
+                <TextView android:id="@+id/txtLocalDevices" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Devices Found: 0" android:textColor="#BB86FC" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <Button android:id="@+id/btnScan" android:layout_width="match_parent" android:layout_height="60dp" android:layout_marginTop="20dp" android:text="AUTO SCAN NETWORK" android:backgroundTint="#00E5FF" android:textColor="#000000" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ATTACK METHODS" android:textColor="#FFFFFF" android:layout_marginTop="25dp" android:textStyle="bold"/>
+
+        <Button android:id="@+id/btnUdp" android:layout_width="match_parent" android:layout_height="55dp" android:text="UDP FLOOD (STRESS)" android:layout_marginTop="10dp" android:backgroundTint="#3700B3"/>
+        <Button android:id="@+id/btnBlank" android:layout_width="match_parent" android:layout_height="55dp" android:text="ROUTER BLANK (RANDOM PORT)" android:layout_marginTop="10dp" android:backgroundTint="#03DAC6"/>
+        <Button android:id="@+id/btnDown" android:layout_width="match_parent" android:layout_height="55dp" android:text="DOWN INTERNET (FLOOD ALL)" android:layout_marginTop="10dp" android:backgroundTint="#CF6679"/>
+        
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            app:cardBackgroundColor="#2D1B4E"
+            app:cardCornerRadius="15dp">
+            <Button android:id="@+id/btnSuper" android:layout_width="match_parent" android:layout_height="70dp" android:text="🚀 ULTRA DDOS ROUTER (CRASH)" android:backgroundTint="#BB86FC" android:textColor="#FFFFFF" android:textSize="18sp" android:textStyle="bold"/>
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+</ScrollView>
