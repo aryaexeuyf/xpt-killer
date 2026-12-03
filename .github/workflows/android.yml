@@ -5,15 +5,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v3
-      
+
       - name: Set up JDK 17
         uses: actions/setup-java@v3
         with:
           java-version: '17'
           distribution: 'temurin'
-          
-      - name: Build APK via Gradle
-        # Kita pakai 'gradle' bukan './gradlew' supaya tidak perlu file wrapper
+
+      - name: Build APK
+        # Langsung pakai perintah 'gradle' (tanpa titik/slash) agar lebih stabil
         run: gradle assembleDebug
 
       - name: Upload APK
